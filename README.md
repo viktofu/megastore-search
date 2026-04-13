@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistema de Busca Otimizado para Catalogo de Produtos - MegaStore
 
 ## Descricao do projeto
@@ -74,3 +75,6 @@ O uso de HashMap permite buscas rapidas mesmo com muitos produtos. O sistema pod
 ## Licenca
 
 Projeto elaborado por Viktor para disciplina de "Data Structure Strategy and Implementation".
+=======
+# megastore-search
+>>>>>>> bdd1664f467b9273639c8097a869a252d0400f31
